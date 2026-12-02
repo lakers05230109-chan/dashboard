@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T21:59:12.608083+08:00",
+  "updated": "2026-12-03T03:53:47.300358+08:00",
   "source": "rss_merged",
   "metrics": {
     "m7_mcap": {
@@ -24,6 +24,15 @@
     }
   },
   "articles": [
+    {
+      "title": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
+      "link": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/",
+      "source": "MIT Technology Review",
+      "date": "12.02",
+      "tags": [],
+      "badge": "NEW",
+      "badge_type": "chip-3"
+    },
     {
       "title": "The Download: AI’s impacts on cryptography and medicine",
       "link": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
@@ -99,15 +108,6 @@
     {
       "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
       "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-      "source": "TechCrunch",
-      "date": "11.28",
-      "tags": [],
-      "badge": "NEW",
-      "badge_type": "chip-3"
-    },
-    {
-      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-      "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
       "source": "TechCrunch",
       "date": "11.28",
       "tags": [],

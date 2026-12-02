@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T21:59:12.608550+08:00",
+  "updated": "2026-12-03T03:53:47.300772+08:00",
   "source": "rss_merged",
   "metrics": {
     "week_filings": {
@@ -101,7 +101,7 @@
   "csrc": {
     "tangji_rank": 190,
     "total": 734,
-    "updated": "2026-12-01",
+    "updated": "2026-12-03",
     "source": "中证监国际部",
     "note": "每周五更新 · 需手动确认排名"
   }
