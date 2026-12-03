@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T03:53:47.300358+08:00",
+  "updated": "2026-12-04T07:28:28.310001+08:00",
   "source": "rss_merged",
   "metrics": {
     "m7_mcap": {
@@ -24,6 +24,15 @@
     }
   },
   "articles": [
+    {
+      "title": "Trump backs congressional investigation into Nvidia CEO Jensen Huang",
+      "link": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/",
+      "source": "TechCrunch",
+      "date": "12.03",
+      "tags": [],
+      "badge": "NEW",
+      "badge_type": "chip-3"
+    },
     {
       "title": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
       "link": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/",
@@ -101,15 +110,6 @@
       "link": "https://ailately.com/articles/chip-smuggling-route-to-china",
       "source": "Hacker News - Front Page:",
       "date": "11.29",
-      "tags": [],
-      "badge": "NEW",
-      "badge_type": "chip-3"
-    },
-    {
-      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-      "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-      "source": "TechCrunch",
-      "date": "11.28",
       "tags": [],
       "badge": "NEW",
       "badge_type": "chip-3"
