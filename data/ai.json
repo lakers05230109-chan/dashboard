@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T07:28:28.310001+08:00",
+  "updated": "2026-12-04T20:44:02.489935+08:00",
   "source": "rss_merged",
   "metrics": {
     "m7_mcap": {
@@ -24,6 +24,33 @@
     }
   },
   "articles": [
+    {
+      "title": "Here’s how AI is hijacking the drug industry from the inside",
+      "link": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+      "source": "MIT Technology Review",
+      "date": "12.04",
+      "tags": [],
+      "badge": "NEW",
+      "badge_type": "chip-3"
+    },
+    {
+      "title": "T. Rowe Price raises $880M for late-stage startups",
+      "link": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
+      "source": "TechCrunch",
+      "date": "12.04",
+      "tags": [],
+      "badge": "NEW",
+      "badge_type": "chip-3"
+    },
+    {
+      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "source": "TechCrunch",
+      "date": "12.04",
+      "tags": [],
+      "badge": "NEW",
+      "badge_type": "chip-3"
+    },
     {
       "title": "Trump backs congressional investigation into Nvidia CEO Jensen Huang",
       "link": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/",
@@ -83,33 +110,6 @@
       "link": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
       "source": "TechCrunch",
       "date": "11.30",
-      "tags": [],
-      "badge": "NEW",
-      "badge_type": "chip-3"
-    },
-    {
-      "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
-      "link": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
-      "source": "Hacker News - Front Page:",
-      "date": "11.30",
-      "tags": [],
-      "badge": "NEW",
-      "badge_type": "chip-3"
-    },
-    {
-      "title": "Claude and I found a dwarf planet candidate",
-      "link": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
-      "source": "Hacker News - Front Page:",
-      "date": "11.29",
-      "tags": [],
-      "badge": "NEW",
-      "badge_type": "chip-3"
-    },
-    {
-      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
-      "link": "https://ailately.com/articles/chip-smuggling-route-to-china",
-      "source": "Hacker News - Front Page:",
-      "date": "11.29",
       "tags": [],
       "badge": "NEW",
       "badge_type": "chip-3"
