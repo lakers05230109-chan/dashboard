@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T20:44:02.489935+08:00",
+  "updated": "2026-12-05T13:49:12.303802+08:00",
   "source": "rss_merged",
   "metrics": {
     "m7_mcap": {
@@ -24,6 +24,33 @@
     }
   },
   "articles": [
+    {
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "source": "TechCrunch",
+      "date": "12.05",
+      "tags": [],
+      "badge": "NEW",
+      "badge_type": "chip-3"
+    },
+    {
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "source": "TechCrunch",
+      "date": "12.05",
+      "tags": [],
+      "badge": "NEW",
+      "badge_type": "chip-3"
+    },
+    {
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "source": "TechCrunch",
+      "date": "12.04",
+      "tags": [],
+      "badge": "NEW",
+      "badge_type": "chip-3"
+    },
     {
       "title": "Here’s how AI is hijacking the drug industry from the inside",
       "link": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
@@ -83,33 +110,6 @@
       "link": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
       "source": "MIT Technology Review",
       "date": "12.01",
-      "tags": [],
-      "badge": "NEW",
-      "badge_type": "chip-3"
-    },
-    {
-      "title": "Raising the stakes for enterprise networks with AI modernization",
-      "link": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
-      "source": "MIT Technology Review",
-      "date": "12.01",
-      "tags": [],
-      "badge": "NEW",
-      "badge_type": "chip-3"
-    },
-    {
-      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
-      "link": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
-      "source": "MIT Technology Review",
-      "date": "12.01",
-      "tags": [],
-      "badge": "NEW",
-      "badge_type": "chip-3"
-    },
-    {
-      "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
-      "link": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
-      "source": "TechCrunch",
-      "date": "11.30",
       "tags": [],
       "badge": "NEW",
       "badge_type": "chip-3"
