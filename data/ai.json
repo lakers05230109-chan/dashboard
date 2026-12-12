@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T21:26:28.442435+08:00",
+  "updated": "2026-12-12T21:30:05.472955+08:00",
   "source": "rss_merged",
   "metrics": {
     "m7_mcap": {
@@ -24,6 +24,15 @@
     }
   },
   "articles": [
+    {
+      "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
+      "link": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
+      "source": "TechCrunch",
+      "date": "12.11",
+      "tags": [],
+      "badge": "NEW",
+      "badge_type": "chip-3"
+    },
     {
       "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
       "link": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
@@ -101,15 +110,6 @@
       "link": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
       "source": "MIT Technology Review",
       "date": "12.04",
-      "tags": [],
-      "badge": "NEW",
-      "badge_type": "chip-3"
-    },
-    {
-      "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
-      "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
-      "source": "TechCrunch",
-      "date": "12.08",
       "tags": [],
       "badge": "NEW",
       "badge_type": "chip-3"
