@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T11:46:11.404006+08:00",
+  "updated": "2026-12-19T11:41:51.671857+08:00",
   "source": "rss_merged",
   "metrics": {
     "obesity_rate": {
@@ -24,6 +24,15 @@
     }
   },
   "articles": [
+    {
+      "title": "F.D.A. Approves Another Powerful GLP-1 for Weight Loss",
+      "link": "https://www.nytimes.com/2026/12/17/well/fda-approves-cagrisema-glp-1-glemway.html",
+      "source": "NYT > Health",
+      "date": "12.17",
+      "tags": [],
+      "badge": "NEW",
+      "badge_type": "chip-3"
+    },
     {
       "title": "An Anti-Trump Protest. Police Threats. Inside a Rift in Diabetes Research.",
       "link": "https://www.nytimes.com/2026/11/09/science/american-diabetes-association-turmoil.html",
@@ -124,19 +133,6 @@
         "试点扩展"
       ],
       "link": "https://news.google.com/search?q=肥胖慢病管理包+医保试点&hl=zh-CN"
-    },
-    {
-      "title": "2026 Q1 中国减重赛道融资 8.6 亿美元：口服 GLP-1 获批最大单笔 2.8 亿美元",
-      "source": "动脉网",
-      "date": "05.13",
-      "badge": "融资",
-      "badge_type": "chip-4",
-      "tags": [
-        "投融资",
-        "口服GLP-1",
-        "管线追踪"
-      ],
-      "link": "https://news.google.com/search?q=中国+减重赛道+融资+2026&hl=zh-CN"
     }
   ]
 }
