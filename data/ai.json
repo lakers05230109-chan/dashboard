@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T12:37:46.920953+08:00",
+  "updated": "2026-12-24T12:43:13.150664+08:00",
   "source": "rss_merged",
   "metrics": {
     "m7_mcap": {
@@ -24,6 +24,15 @@
     }
   },
   "articles": [
+    {
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "source": "TechCrunch",
+      "date": "12.23",
+      "tags": [],
+      "badge": "NEW",
+      "badge_type": "chip-3"
+    },
     {
       "title": "The shocking methane math of the data center boom",
       "link": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
@@ -99,15 +108,6 @@
     {
       "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
       "link": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
-      "source": "Hacker News - Front Page:",
-      "date": "12.21",
-      "tags": [],
-      "badge": "NEW",
-      "badge_type": "chip-3"
-    },
-    {
-      "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
-      "link": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
       "source": "Hacker News - Front Page:",
       "date": "12.21",
       "tags": [],
