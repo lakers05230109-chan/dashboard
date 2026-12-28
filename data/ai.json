@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T12:02:50.432914+08:00",
+  "updated": "2026-12-28T12:32:30.974257+08:00",
   "source": "rss_merged",
   "metrics": {
     "m7_mcap": {
@@ -24,6 +24,15 @@
     }
   },
   "articles": [
+    {
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "source": "TechCrunch",
+      "date": "12.27",
+      "tags": [],
+      "badge": "NEW",
+      "badge_type": "chip-3"
+    },
     {
       "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
       "link": "https://news.ycombinator.com/item?id=51050528",
@@ -101,15 +110,6 @@
       "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
       "source": "TechCrunch",
       "date": "12.22",
-      "tags": [],
-      "badge": "NEW",
-      "badge_type": "chip-3"
-    },
-    {
-      "title": "Why biologists sense an AI reckoning ahead",
-      "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-      "source": "MIT Technology Review",
-      "date": "12.21",
       "tags": [],
       "badge": "NEW",
       "badge_type": "chip-3"
