@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T12:45:53.463683+08:00",
+  "updated": "2026-12-31T12:51:19.888358+08:00",
   "source": "rss_merged",
   "metrics": {
     "m7_mcap": {
@@ -24,6 +24,15 @@
     }
   },
   "articles": [
+    {
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "source": "TechCrunch",
+      "date": "12.30",
+      "tags": [],
+      "badge": "NEW",
+      "badge_type": "chip-3"
+    },
     {
       "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
       "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
@@ -100,15 +109,6 @@
       "title": "AI is giving people an extreme case of future shock",
       "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
       "source": "MIT Technology Review",
-      "date": "12.24",
-      "tags": [],
-      "badge": "NEW",
-      "badge_type": "chip-3"
-    },
-    {
-      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-      "source": "TechCrunch",
       "date": "12.24",
       "tags": [],
       "badge": "NEW",
