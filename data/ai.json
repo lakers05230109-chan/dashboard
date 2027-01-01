@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T12:51:19.888358+08:00",
+  "updated": "2027-01-01T13:08:59.572363+08:00",
   "source": "rss_merged",
   "metrics": {
     "m7_mcap": {
@@ -24,6 +24,42 @@
     }
   },
   "articles": [
+    {
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "source": "TechCrunch",
+      "date": "12.31",
+      "tags": [],
+      "badge": "NEW",
+      "badge_type": "chip-3"
+    },
+    {
+      "title": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
+      "link": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
+      "source": "Hacker News - Front Page:",
+      "date": "12.31",
+      "tags": [],
+      "badge": "NEW",
+      "badge_type": "chip-3"
+    },
+    {
+      "title": "Ask HN: Good alternatives to Claude?",
+      "link": "https://news.ycombinator.com/item?id=51139409",
+      "source": "Hacker News - Front Page:",
+      "date": "12.31",
+      "tags": [],
+      "badge": "NEW",
+      "badge_type": "chip-3"
+    },
+    {
+      "title": "Claude Sift Beacon Evidence",
+      "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "source": "Hacker News - Front Page:",
+      "date": "12.31",
+      "tags": [],
+      "badge": "NEW",
+      "badge_type": "chip-3"
+    },
     {
       "title": "How to get the AI pop-ups in your Google Docs to go away",
       "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
@@ -74,42 +110,6 @@
       "link": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
       "source": "Hacker News - Front Page:",
       "date": "12.29",
-      "tags": [],
-      "badge": "NEW",
-      "badge_type": "chip-3"
-    },
-    {
-      "title": "Check if Claude Desktop's hidden device check ran on your computer",
-      "link": "https://github.com/LayoutXML/Umber-Finch-check",
-      "source": "Hacker News - Front Page:",
-      "date": "12.28",
-      "tags": [],
-      "badge": "NEW",
-      "badge_type": "chip-3"
-    },
-    {
-      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-      "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-      "source": "TechCrunch",
-      "date": "12.27",
-      "tags": [],
-      "badge": "NEW",
-      "badge_type": "chip-3"
-    },
-    {
-      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-      "link": "https://news.ycombinator.com/item?id=51050528",
-      "source": "Hacker News - Front Page:",
-      "date": "12.25",
-      "tags": [],
-      "badge": "NEW",
-      "badge_type": "chip-3"
-    },
-    {
-      "title": "AI is giving people an extreme case of future shock",
-      "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-      "source": "MIT Technology Review",
-      "date": "12.24",
       "tags": [],
       "badge": "NEW",
       "badge_type": "chip-3"
